@@ -1,4 +1,6 @@
 export const COLORS = {
-background: "#EFF3F9",
+background: "#FFF",
 BlueIcon :"#ff4d29"
 };
+
+/*#EFF3F9 */
